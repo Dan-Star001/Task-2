@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        h1{
+            color: #333;
+            text-align: center;
+            margin: 20px 0;
+        }
+        div {
+            margin: 20px;
+            padding: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            background-color: #f9f9f9;
+        }
+        h2 {
+            color: #555;
+            margin-bottom: 10px;
+        }
+        ol {
+            padding: 0 0 0 30px;
+        }
+        li, p {
+            margin-bottom: 10px;
+        }
+        strong {
+            color: #000;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <h1>
+        Version Control (Git and Github)
+    </h1>
+    <div>
+        <h2>Creating Repository</h2>
+        <p>To create a new repository on GitHub, follow these steps:</p>
+        <ol>
+            <li>Log into your GitHub account.</li>
+            <li>Click on the repository option under the profile icon dropdown in the top right corner.</li>
+            <li>Click on the New button at the top right corner</li>
+            <li>Enter a repository name and description (optional).</li>
+            <li>Choose the repository visibility (public or private).</li>
+            <li>Click "Create repository".</li>
+        </ol>
+    </div>
+    <div>
+        <h2>Cloning Repository</h2>
+        <p>To clone a repository from GitHub to your local machine, follow these steps:</p>
+        <ol>
+            <li>Navigate to the repository you want to clone on GitHub.</li>
+            <li>Click the "Code" button and copy the repository URL.</li>
+            <li>Open your terminal or command prompt.</li>
+            <li>Use the command <strong>git clone "repository-url"</strong> to clone the repository to your local machine.</li>
+        </ol>
+    </div>
+    <div>
+        <h2>Creating Branches</h2>
+        <p>To create a new branch in your local repository, follow these steps:</p>
+        <ol>
+            <li>Navigate to your local repository using the terminal.</li>
+            <li>Use the command <strong>git checkout -b "branch-name"</strong> to create and switch to a new branch. Replace "branch-name" with your desired branch name.</li>
+        </ol>
+    </div>
+    <div>
+        <h2>Making Changes and Committing</h2>
+        <p>To make changes to your local repository and commit them, follow these steps:</p>
+        <ol>
+            <li>Navigate to your local repository using the terminal.</li>
+            <li>Make changes to the files as needed.</li>
+            <li>Use <strong>git add "file-name"</strong> to stage the changes you want to commit. You can use `git add .` to stage all changes.</li>
+            <li>Use `git commit -m "Your commit message"` to commit the staged changes with a descriptive message.</li>
+        </ol>
+    </div>
+    <div>
+        <h2>Reverting Commits</h2>
+        <p>To revert a commit in your local repository, follow these steps:</p>
+        <ol>
+            <li>Navigate to your local repository using the terminal.</li>
+            <li>Use the command <strong>git log</strong> to view the commit history and find the commit hash you want to revert to.</li>
+            <li>Use the command <strong>git revert "commit-hash"</strong> to create a new commit that undoes the changes made in the specified commit. Replace "commit-hash" with the actual hash of the commit you want to revert.</li>
+        </ol>
+    </div>
+    <div>
+        <h2>Pushing Changes to GitHub</h2>
+        <p>To push your committed changes to the remote repository on GitHub, follow these steps:</p>
+        <ol>
+            <li>Ensure you are in your local repository directory in the terminal.</li>
+            <li>Use the command <strong>git push origin "branch-name"</strong> to push your changes to the specified branch on GitHub. Replace "branch-name"     with the name of your branch, typically "main" or "master".</li>
+        </ol>
+    </div>
+    <div>
+        <h2>Pulling changes </h2>
+        <p>To pull the latest changes from the remote repository on GitHub to your local repository, follow these steps:</p>
+        <ol>
+            <li>Ensure you are in your local repository directory in the terminal.</li>
+            <li>Use the command <strong>git pull origin "branch-name"</strong> to fetch and merge changes from the specified branch on GitHub into your local branch. Replace "branch-name" with the name of your branch, typically "main" or "master".</li>
+        </ol> 
+    </div>
+    <div>
+        <h2>Upstream Fetching</h2>
+        <p>To fetch changes from an upstream repository to your local repository, follow these steps:</p>
+        <ol>
+            <li>Ensure you have added the upstream repository as a remote. You can do this using the command <strong>git remote add upstream "upstream-repo-url"</strong>. Replace "upstream-repo-url" with the URL of the upstream repository.</li>
+            <li>Use the command <strong>git fetch upstream</strong> to fetch the latest changes from the upstream repository.</li>
+            <li>To merge the fetched changes into your local branch, use the command <strong>git merge upstream/"branch-name"</strong>. Replace "branch-name" with the name of the branch you want to merge from the upstream repository.</li>
+        </ol>
+    </div>
+    <div>
+        <h2>Downstream Fetching</h2>
+        <p>To fetch changes from a downstream repository to your local repository, follow these steps:</p>
+        <ol>
+            <li>Ensure you have added the downstream repository as a remote. You can do this using the command <strong>git remote add downstream "downstream-repo-url"</strong>. Replace "downstream-repo-url" with the URL of the downstream repository.</li>
+            <li>Use the command <strong>git fetch downstream</strong> to fetch the latest changes from the downstream repository.</li>
+            <li>To merge the fetched changes into your local branch, use the command <strong>git merge downstream/"branch-name"</strong>. Replace "branch-name" with the name of the branch you want to merge from the downstream repository.</li>
+        </ol>
+    </div>
+    <div>
+        <h2>Merging and Renaming branches</h2>
+        <p>To merge branches and rename a branch in your local repository, follow these steps:</p>
+        <ol>
+            <li>To merge a branch into your current branch, use the command <strong>git merge "branch-name"</strong>. Replace "branch-name" with the name of the branch you want to merge.</li>
+            <li>To rename the current branch, use the command <strong>git branch -m "new-branch-name"</strong>. Replace "new-branch-name" with the desired name for the branch.</li>
+        </ol>
+    </div>
+    <div>
+        <h2>Reviewing Merging</h2>
+        <p>To review the changes made during a merge operation in your local repository, follow these steps:</p>
+        <ol>
+            <li>Use the command <strong>git log --oneline --graph</strong> to view a visual representation of the commit history and merge points.</li>
+            <li>Use the command <strong>git show "commit-hash"</strong> to view the details of a specific commit. Replace "commit-hash" with the hash of the commit you want to review.</li>
+        </ol>
+    </div>
+    <div>
+        <h2>Reverting Pull Request</h2>
+        <p>To revert a pull request in your local repository, follow these steps:</p>
+        <ol>
+            <li>Identify the merge commit hash of the pull request you want to revert using <strong>git log</strong>.</li>
+            <li>Use the command <strong>git revert -m 1 "merge-commit-hash"</strong> to revert the pull request. Replace "merge-commit-hash" with the actual hash of the merge commit.</li>
+        </ol>
+    </div>
+</body>
+</html>
